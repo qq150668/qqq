@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>皇冠体育 · 官方赛事中心</title>
+  <link rel="stylesheet" href="./css/index.css" />
+</head>
+<body>
+  <main class="page home">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="皇冠体育首页">
+        <span class="brand-mark">C</span>
+        <span>
+          <strong>CROWN</strong>
+          <small>SPORTS</small>
+        </span>
+      </a>
+      <div class="live-status"><i></i> 全天在线</div>
+    </header>
+
+    <div class="hero-block">
+      <div class="hero" id="hero" hidden>
+        <div class="hero-viewport" id="heroViewport">
+          <div class="hero-track" id="heroTrack"></div>
+        </div>
+        <div class="hero-dots" id="heroDots"></div>
+      </div>
+      <div class="notice" id="notice" hidden>
+        <span class="notice-tag">公告</span>
+        <div class="notice-marquee">
+          <div class="notice-inner" id="noticeInner"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="match-hub" aria-label="热门赛事">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">MATCH CENTER</span>
+          <h2>今日热门赛事</h2>
+        </div>
+        <span class="match-count">实时更新</span>
+      </div>
+
+      <div class="match-grid">
+        <article class="match-card featured">
+          <div class="match-meta"><span><i></i> 英超联赛</span><time>23:30</time></div>
+          <div class="teams">
+            <div class="team"><span class="team-crest red">A</span><strong>阿森纳</strong></div>
+            <div class="versus"><small>VS</small><strong>未开赛</strong></div>
+            <div class="team"><span class="team-crest blue">M</span><strong>曼城</strong></div>
+          </div>
+        </article>
+        <article class="match-card">
+          <div class="match-meta"><span>西甲联赛</span><time>04:00</time></div>
+          <div class="teams compact">
+            <div class="team"><span class="team-crest gold">R</span><strong>皇家马德里</strong></div>
+            <div class="versus"><small>VS</small></div>
+            <div class="team"><span class="team-crest navy">A</span><strong>马竞</strong></div>
+          </div>
+        </article>
+        <article class="match-card">
+          <div class="match-meta"><span>欧冠联赛</span><time>03:45</time></div>
+          <div class="teams compact">
+            <div class="team"><span class="team-crest blue">I</span><strong>国际米兰</strong></div>
+            <div class="versus"><small>VS</small></div>
+            <div class="team"><span class="team-crest red">M</span><strong>拜仁</strong></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="service-strip" aria-label="服务优势">
+      <div><strong>24H</strong><span>在线服务</span></div>
+      <div><strong>极速</strong><span>快速响应</span></div>
+      <div><strong>安全</strong><span>信息保护</span></div>
+    </section>
+
+    <!-- 红单横滑区 -->
+    <div class="home-bar">
+      <div class="section-heading promotion-heading">
+        <div>
+          <span class="eyebrow">LIMITED OFFER</span>
+          <h2>官方活动</h2>
+        </div>
+      </div>
+      <div class="hongdan-panel" id="hongdanPanel">
+        <div class="hongdan-box" id="hongdanBox"></div>
+      </div>
+    </div>
+    </section>
+
+  
+
+ 
+  </main>
+
+  <div class="bottom-bar" id="bottomBar">
+    <a href="https://work.weixin.qq.com/ca/cawcde0a83353681d4" class="action-btn" target="_blank" rel="noopener noreferrer" aria-label="立即联系微信客服">
+      <span class="wechat-icon"></span>
+      <span>微信客服咨询</span>
+      <b>立即联系</b>
+    </a>
+  </div>
+
+  <!-- 大图查看器 -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button">关闭</button>
+    <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="上一张">‹</button>
+    <div class="lightbox-stage" id="lightboxStage">
+      <img id="lightboxImage" alt="大图" />
+    </div>
+    <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="下一张">›</button>
+  </div>
+
+  <!-- 配置必须最先加载：home.js 会读取 window.PAGE_CONFIG -->
+  <script src="./js/watch-config.js?v=42"></script>
+  <script src="./js/home.js?v=42"></script>
+  <script src="./js/lightbox-zoom.js?v=42"></script>
+</body>
+</html>
